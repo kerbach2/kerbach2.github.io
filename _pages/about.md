@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a researcher and lecturer working currently focusing on changes in expressions of part-hood and measurement in historical and present day varieties of English. This focus is my habilitation project, which I am carrying out in [English Linguistics at Saarland University](https://www.uni-saarland.de/lehrstuhl/gergel.html), and which I began with the support of [Remus Gergel](https://www.uni-saarland.de/lehrstuhl/gergel/facultystaff/englishlinguisticfaculty/prof-dr-remus-gergel.html). I am currently Stellvertretende Professur ('Acting Professor') of English Linguistics in the Department of English at [Saarland University](https://www.uni-saarland.de/lehrstuhl/gergel.html).
+I am a researcher and lecturer working currently focusing on cognitive underpinnings to changes in expressions of part-hood and measurement across historical and present day varieties of English. This focus is my habilitation project, which I am carrying out at [Saarland University]([https://www.uni-saarland.de](https://www.uni-saarland.de/en/home.html)), and which I began with the support of [Remus Gergel](https://www.uni-saarland.de/lehrstuhl/gergel/facultystaff/englishlinguisticfaculty/prof-dr-remus-gergel.html). I am currently Stellvertretende Professur ('Acting Professor') of English Linguistics in the Department of English at [Saarland University](https://www.uni-saarland.de/lehrstuhl/gergel.html).
 
-My research interests revolve around language as a part of cognition and the nature of the relationship between the two. For example, my work on countability has motivated the hypothesis that differences in word categories that we see across languages are shaped by the frequency of category indicators in the acquisition process. I have ongoing projects that focus on realizations of the count-mass distinction, plurality, gesture, social categories, and social meaning.
+The relationship between language and cognition is the basis of my research interests. For example, my work on countability has motivated the hypothesis that differences in word categories that we see across languages are shaped by the frequency of category indicators in the acquisition process. I have ongoing projects that focus on realizations of the count-mass distinction, plurality, gesture, social categories, and social meaning.
 
 I am committed to open science as well as equity, diversity, and inclusivity in research and education. This is best represented by my role in the project ["Rasse" - Zur Aushandlung eine belasteten deutschen Ausdrucks](https://www.buergeruni.hhu.de/en/stabsstelle-buergeruniversitaet/partizipative-forschung/buergeruniversitaet-in-der-forschung/gefoerderte-projekte) ('“Race” - On the negotiation of a fraught German term'), which has investigated race talk and policy in Germany and the USA. 
 
@@ -33,9 +33,6 @@ I am committed to open science as well as equity, diversity, and inclusivity in 
 
 ***
 
-**March 27, 2026** Paper with Remus Gergel, "[Transitioning developmental paths in modal flavors: an experimental pilot study](https://doi.org/10.1075/elt.00065.erb)" published in *Evolutionary Linguistic Theory*. ([[Preprint](https://www.uni-saarland.de/fileadmin/upload/lehrstuhl/gergel/publications_gergel/Modal_development_experiments.pdf)])
-
-***
 
 
 
